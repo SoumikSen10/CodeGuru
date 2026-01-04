@@ -33,22 +33,6 @@ The application runs entirely on the local machine, ensuring privacy, low latenc
 - **Ollama** – local LLM runtime
 - **Requests** – API communication
 
----
-
-## 📂 Project Structure
-
-```
-
-MultiLang_CodeAssistant_CodeLama/
-│
-├── app.py              # Main Gradio application
-├── requirements.txt    # Python dependencies
-└── README.md           # Project documentation
-
-````
-
----
-
 ## ⚙️ Setup & Installation
 
 ### 1️⃣ Clone the Repository
